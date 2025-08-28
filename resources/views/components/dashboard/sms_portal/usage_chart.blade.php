@@ -2,7 +2,7 @@
 <div class="card border-0 px-25">
     <div class="card-header px-0 border-0">
         <h6 class="fw-500 fs-18 d-flex align-center">SMS Usage Analytics
-            <span class="badge badge-round badge-light badge-sm ms-15">Last 30 days</span>
+            <span class="badge badge-round badge-light badge-md ms-15">Last 30 days</span>
         </h6>
     </div>
     <div class="card-body p-0">

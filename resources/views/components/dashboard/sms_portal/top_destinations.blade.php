@@ -11,7 +11,7 @@
             <div class="destination-item d-flex justify-content-between align-items-center mb-20 p-15 {{ $index === 0 ? 'bg-primary-transparent' : 'bg-light' }} radius-md">
                 <div class="d-flex align-items-center">
                     <div class="destination-rank me-15">
-                        <span class="badge badge-round {{ $index === 0 ? 'badge-primary' : 'badge-light' }} badge-sm">{{ $index + 1 }}</span>
+                        <span class="badge badge-round {{ $index === 0 ? 'badge-primary' : 'badge-light' }} badge-md">{{ $index + 1 }}</span>
                     </div>
                     <div class="destination-info">
                         <div class="fw-500 fs-14 color-dark">{{ $destination['country'] }}</div>

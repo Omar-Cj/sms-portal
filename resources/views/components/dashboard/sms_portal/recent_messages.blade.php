@@ -2,7 +2,7 @@
 <div class="card border-0 px-25 h-100">
     <div class="card-header px-0 border-0">
         <h6 class="fw-500 fs-18 d-flex align-center">Recent Messages
-            <span class="badge badge-round badge-success badge-sm ms-15">{{ count($smsData['recent_messages']) }} messages</span>
+            <span class="badge badge-round badge-success badge-md ms-15">{{ count($smsData['recent_messages']) }} messages</span>
         </h6>
     </div>
     <div class="card-body p-0">
@@ -35,17 +35,17 @@
                         <td>
                             @switch($message['status'])
                                 @case('delivered')
-                                    <span class="badge badge-round badge-success badge-sm">
+                                    <span class="badge badge-round badge-success badge-md">
                                         <i class="uil uil-check-circle"></i> Delivered
                                     </span>
                                     @break
                                 @case('pending')
-                                    <span class="badge badge-round badge-warning badge-sm">
+                                    <span class="badge badge-round badge-warning badge-md">
                                         <i class="uil uil-clock"></i> Pending
                                     </span>
                                     @break
                                 @case('failed')
-                                    <span class="badge badge-round badge-danger badge-sm">
+                                    <span class="badge badge-round badge-danger badge-md">
                                         <i class="uil uil-exclamation-circle"></i> Failed
                                     </span>
                                     @break

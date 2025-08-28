@@ -81,7 +81,7 @@
                         <h6 class="fw-600 fs-14 mb-5">5,000</h6>
                         <p class="fs-12 mb-10" style="color: rgba(255,255,255,0.8)">Credits</p>
                         <small class="fw-500">$200</small>
-                        <div class="badge badge-round badge-warning badge-sm mt-5">Popular</div>
+                        <div class="badge badge-round badge-warning badge-md mt-5">Popular</div>
                     </div>
                 </div>
                 <div class="col-4">
